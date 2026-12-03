@@ -11,6 +11,6 @@
 I've been waiting for you to ascend the throne.
 
 ![](/images/topimg.jpeg)
-解離健忘びっくりしやすい
-[廃墟](https://himorogi.github.io) x@html__body threads@satsukihatsu31👋
+鳥跡：解離健忘びっくりしやすい
+[廃墟](https://himorogi.github.io) |x@Shift_JIS_|threads@satsukihatsu31👋
 {: style="font-size:80%;"}
